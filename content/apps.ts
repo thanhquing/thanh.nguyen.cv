@@ -44,7 +44,7 @@ export const apps: StoreApp[] = [
     languages: "Vietnamese",
     description: [
       "JobRadar scans ITviec, TopDev and the careers pages of about 87 companies in Ho Chi Minh City, then shows every matching job in one place, so you can apply on the company's own page instead of going through a recruiter.",
-      "Out of the box it looks for Frontend and React roles in Ho Chi Minh City. Add a profile for any other role, such as Backend, Mobile or Data, and it searches for that too.",
+      "Out of the box it looks for Frontend and React, Product Engineer and Forward Deployed Engineer roles in Ho Chi Minh City. Add a profile for any other role, such as Backend, Mobile or Data, and it searches for that too.",
     ],
     features: [
       {
