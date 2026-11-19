@@ -25,6 +25,8 @@ Portfolio and app store of **Nguyễn Tuấn Thanh**, a senior fullstack enginee
 
 **App Store** at [`/apps`](https://kimthanhsoft.com/apps) for the Mac apps I build and use: [JobRadar](https://kimthanhsoft.com/apps/jobradar) and [DualMouse](https://kimthanhsoft.com/apps/dualmouse). Each app has a detail page with real screenshots or an interactive demo, and a purchase sheet that is ready for pricing.
 
+The logo and favicon are a hand-drawn line-art SVG portrait, in the same indigo and mint as the app icons. Shared links get a 1200×630 card with the portrait and name.
+
 Dark and light themes, responsive down to phones, keyboard accessible, and `prefers-reduced-motion` aware.
 
 ## Stack

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="32 2 136 136">
+  <defs>
+    <clipPath id="round"><rect x="32" y="2" width="136" height="136" rx="30"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b7dff"/><stop offset="1" stop-color="#2b2a78"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#6ee7b7" stop-opacity=".3"/><stop offset="1" stop-color="#6ee7b7" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g clip-path="url(#round)">
+  <rect x="-60" y="-60" width="320" height="320" fill="url(#bg)"/>
+    <!-- shoulders / polo -->
+    <path d="M10 216 C14 176 44 159 78 151 L100 182 L122 151 C156 159 186 176 190 216 Z" fill="#161a45"/>
+    <!-- neck + shadow under the chin -->
+    <path d="M80 128 L79 152 L100 182 L121 152 L120 128 Z" fill="#2c2f7a"/>
+    <path d="M80 136 C92 146 108 146 120 136 L120 144 C108 152 92 152 80 144 Z" fill="#202366"/>
+    <path d="M56 70 C53 101 58 123 74 137 C86 147 114 147 126 137 C142 123 147 101 144 70 L146 60 L54 60 Z" fill="#5a5ce0"/>
+    <path d="M55 80 C42 74 39 96 47 105 C50 109 54 109 57 107 Z M145 80 C158 74 161 96 153 105 C150 109 146 109 143 107 Z" fill="#5a5ce0"/>
+    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke-width="8">
+        <path d="M10 216 C14 176 44 159 78 151"/>
+        <path d="M190 216 C186 176 156 159 122 151"/>
+        <path d="M80 130 L79 151 M120 130 L121 151"/>
+        <!-- collar -->
+        <path d="M78 151 L90 183 L100 169 L110 183 L122 151"/>
+        <!-- ears -->
+        <path d="M55 80 C42 74 39 96 47 105 C50 109 54 109 57 107"/>
+        <path d="M145 80 C158 74 161 96 153 105 C150 109 146 109 143 107"/>
+        <!-- full round face -->
+        <path d="M56 70 C53 101 58 123 74 137 C86 147 114 147 126 137 C142 123 147 101 144 70"/>
+      </g>
+      <g stroke-width="5.5">
+        <!-- placket + buttons -->
+        <path d="M100 169 L100 200"/>
+        <!-- inner ear -->
+        <path d="M50 88 C52 92 53 96 52 100 M150 88 C148 92 147 96 148 100"/>
+        <!-- brows: confident, slightly angled -->
+        <path d="M67 72 C74 66 84 66 92 69"/>
+        <path d="M108 69 C116 66 126 66 133 72"/>
+        <!-- smiling eyes + lower lids -->
+        <path d="M70 85 C76 79 84 79 90 85"/>
+        <path d="M110 85 C116 79 124 79 130 85"/>
+        <!-- nose -->
+        <path d="M100 89 L96 104 C99 107 104 107 107 104"/>
+        <!-- smile lines -->
+      </g>
+      <!-- big smile -->
+      <path d="M79 113 C88 130 112 130 121 113 C110 118 90 118 79 113 Z" fill="#fff" stroke-width="5.5"/>
+    </g>
+    <circle cx="100" cy="190" r="2.6" fill="#fff"/>
+    <circle cx="100" cy="201" r="2.6" fill="#fff"/>
+    <!-- mint collar trim, like the stripe on the real polo -->
+    <path d="M91 181 L81 156 M109 181 L119 156" stroke="#6ee7b7" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- hair: dark, short crop with lift on top -->
+    <path d="M54 77 C47 46 59 20 86 13 C99 9 115 10 127 15 C146 23 156 46 146 77 C144 66 141 58 135 53 C123 57 109 57 97 55 C85 53 73 52 65 56 C59 60 56 68 54 77 Z" fill="#161a45" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+
+  </g>
+</svg>

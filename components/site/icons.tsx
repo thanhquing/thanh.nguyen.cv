@@ -16,20 +16,3 @@ export function LinkedInIcon({ size = 18, className }: P) {
     </svg>
   );
 }
-
-/** The site mark: two overlapping cursors, borrowed from the DualMouse icon. */
-export function Mark({ size = 28 }: P) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden>
-      <defs>
-        <linearGradient id="mk" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#7b7dff" />
-          <stop offset="1" stopColor="#2b2a78" />
-        </linearGradient>
-      </defs>
-      <rect width="32" height="32" rx="9" fill="url(#mk)" />
-      <path d="M9 7v14l3.6-3.4 2.4 5.2 2.3-1-2.4-5.1h5z" fill="#fff" />
-      <circle cx="23" cy="22" r="3.2" fill="#6ee7b7" />
-    </svg>
-  );
-}

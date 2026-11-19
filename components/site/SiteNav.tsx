@@ -5,7 +5,6 @@ import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { Moon, Store, Sun } from "lucide-react";
 import { tenantList, type TenantId } from "@/content/profile";
-import { Mark } from "./icons";
 import s from "./site.module.css";
 
 // The theme lives on <html data-theme> (set before paint in layout.tsx); CSS picks the icon.
@@ -78,10 +77,11 @@ export function SiteNav({ children, store = false }: { children?: React.ReactNod
   return (
     <header className={s.nav} data-scrolled={scrolled}>
       <div className={`container ${s.navInner}`}>
-        <Link href="/" className={s.brand} aria-label="Nguyen Tuan Thanh, home">
-          <Mark />
+        <Link href="/" className={s.brand} aria-label="thanh.nguyen.cv, home">
+          <img src="/brand/mark.svg" alt="" width={32} height={32} className={s.brandMark} />
           <span>
-            kimthanhsoft<span className={s.brandDim}>{store ? " apps" : ".com"}</span>
+            thanh.nguyen<span className={s.brandDim}>.cv</span>
+            {store && <span className={s.brandApps}>Apps</span>}
           </span>
         </Link>
 
