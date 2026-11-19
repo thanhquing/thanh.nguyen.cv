@@ -13,6 +13,13 @@ Personal portfolio + App Store for kimthanhsoft.com (the user's domain; earlier 
 - Security: React and Next are pinned exact. Before upgrading, check advisories:
   `curl -s "https://api.github.com/advisories?ecosystem=npm&affects=next&per_page=10"` (also `react-server-dom-webpack`), then `npm audit`.
 
+## Cloudflare security and cost (checked 2026-11-19)
+- Zone kimthanhsoft.com is on the Free plan; Workers Free tier (static assets are free and unmetered). DDoS protection is automatic.
+- Enabled with the user's OK: Always Use HTTPS, Minimum TLS 1.2, Bot Fight Mode. Already on: Browser Integrity Check, Email Obfuscation.
+- `public/_headers`: HSTS (no includeSubDomains, the tableqr subdomains aren't HTTPS-only), CSP self-only (inline allowed for Next/Motion), X-Frame-Options DENY, nosniff, referrer and permissions policies, immutable caching for `/_next/static/*`. Re-test the live site for CSP errors after adding any third-party script, font or image host.
+- The user can't afford surprise bills: never enable anything paid (Workers Paid, ACM, Argo, Pro plan, Load Balancing, Cache Reserve) without asking first and stating the price. The account has R2 Paid active (not used by this site) and domain auto-renew on.
+- If attacked: Cloudflare dashboard → kimthanhsoft.com → Overview → Under Attack Mode (free).
+
 ## Content
 - `content/profile.ts`: three "tenants" (roles), in the user's priority order: Senior Fullstack Engineer (`/`, main page), Frontend Lead (`/lead`), Senior Frontend Engineer (`/frontend`). Facts come only from the three CVs in `../InterviewSpecs/` (`NguyenTuanThanh_CV_Fullstack.html`, `NguyenTuanThanh_CV_FrontendLead.html`, `NguyenTuanThanh_Frontend_CV.html`); never invent claims or numbers.
 - `content/chat.ts`: scripted answers for the hero "Ask my portfolio" console (CV facts only). Free text is keyword-matched to a prompt, else a fallback. No real LLM: the user decided (2026-11-19) to keep it scripted, so don't propose wiring DeepSeek in again unless they ask. If they do, proxy it through a Cloudflare Worker with Turnstile + rate/budget limits.
