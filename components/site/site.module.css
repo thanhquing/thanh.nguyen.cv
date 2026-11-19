@@ -1,0 +1,175 @@
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid transparent;
+  transition: background-color 0.25s ease, border-color 0.25s ease, backdrop-filter 0.25s ease;
+}
+.nav[data-scrolled="true"] {
+  background: color-mix(in srgb, var(--bg) 72%, transparent);
+  backdrop-filter: saturate(160%) blur(16px);
+  -webkit-backdrop-filter: saturate(160%) blur(16px);
+  border-bottom-color: var(--border);
+}
+.navInner {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  height: 4.25rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.05rem;
+}
+.brandDim {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.links {
+  display: flex;
+  gap: 0.25rem;
+  margin-left: 1rem;
+}
+.links a {
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+.links a:hover {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.iconButton {
+  display: inline-grid;
+  place-items: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.iconButton:hover {
+  border-color: var(--border-strong);
+}
+.moon,
+:global([data-theme="light"]) .sun {
+  display: none;
+}
+:global([data-theme="light"]) .moon {
+  display: block;
+}
+.iconButton:active {
+  transform: scale(0.94);
+}
+
+.pillLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.4rem;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: border-color 0.2s ease;
+}
+.pillLink:hover {
+  border-color: var(--border-strong);
+}
+
+.roles {
+  display: inline-flex;
+  padding: 0.2rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.role {
+  position: relative;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+.role[data-on="true"] {
+  color: var(--accent-ink);
+}
+.rolePill {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 6px 20px -6px var(--accent);
+}
+.roleLabel {
+  position: relative;
+  white-space: nowrap;
+}
+.roleShort {
+  display: none;
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0 2.5rem;
+  margin-top: 6rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.footerInner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.footerDim {
+  color: var(--faint);
+}
+
+@media (max-width: 52rem) {
+  .links {
+    display: none;
+  }
+}
+@media (max-width: 34rem) {
+  .navInner {
+    gap: 0.5rem;
+  }
+  .brand > span,
+  .roleLong,
+  .pillLink .pillText {
+    display: none;
+  }
+  .roleShort {
+    display: inline;
+  }
+  .role {
+    padding: 0.42rem 0.7rem;
+  }
+  .pillLink {
+    padding: 0 0.75rem;
+  }
+}

@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# thanh.nguyen.cv — kimthanh.com
 
-## Getting Started
+Portfolio cá nhân + App Store cho các app tự build.
 
-First, run the development server:
+- 3 vai trò, nút chuyển ở thanh trên (đổi nội dung và màu nhấn tại chỗ). Khi nộp đơn, gửi đúng link theo vị trí:
+  - `/` — Senior Fullstack Engineer (trang chính, màu mint)
+  - `/lead` — Frontend Lead (màu indigo)
+  - `/frontend` — Senior Frontend Engineer (màu cam)
+- Đầu trang là khung chat "Ask my portfolio": câu trả lời stream về kèm thẻ giao diện (generative UI), tab Events hiện luồng sự kiện kiểu AG-UI.
+- Phần Work có 4 demo tương tác: SDK nhúng, multi-tenant (có tiếng Ả Rập RTL), typewriter buffer, mô hình team AI (bản Fullstack: luồng request qua API/Lambda/S3/PostgreSQL).
+- `/apps` — App Store: JobRadar, DualMouse. Trang chi tiết có ảnh chụp thật (JobRadar), demo 2 con trỏ (DualMouse), nút Get mở bảng mua. Chưa bán nên nút hiện "Coming soon" và cho đăng ký nhận email khi ra mắt.
+
+## Chạy
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+source ~/.nvm/nvm.sh && nvm use   # Node 26 LTS
+npm install
+npm run dev                       # http://localhost:3000
+npm run build                     # xuất trang tĩnh ra out/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Sửa nội dung
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Kinh nghiệm, kỹ năng, phần giới thiệu: `content/profile.ts` (lấy từ CV)
+- Câu trả lời của khung chat: `content/chat.ts`
+- App Store: `content/apps.ts`. Khi bán app: điền `price` (vd. `"$9"`) và `checkoutUrl` (link thanh toán), nút Get sẽ thành nút Buy.
+- Icon và ảnh chụp app: `public/apps/<tên-app>/`
+- File CV PDF: `public/cv/`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Đưa lên kimthanh.com (Cloudflare)
 
-## Learn More
+```bash
+npx wrangler@latest login         # lần đầu
+npm run deploy                    # build + deploy lên Cloudflare Workers (static assets)
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Sau đó vào Cloudflare → Workers & Pages → `thanh-nguyen-cv` → Settings → Domains & Routes → thêm Custom domain `kimthanh.com` (và `www.kimthanh.com` nếu muốn).

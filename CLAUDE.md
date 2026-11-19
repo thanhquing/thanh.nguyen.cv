@@ -1,0 +1,30 @@
+# thanh.nguyen.cv — CLAUDE.md
+
+Personal portfolio + App Store for kimthanh.com. GitHub: github.com/thanhquing/thanh.nguyen.cv (push via the `thanhquing.github.com` SSH host alias). Reply to the user in Vietnamese; page copy is English.
+
+@AGENTS.md
+
+## Stack
+- Next.js 16 (App Router), React 19, TypeScript, CSS Modules. Node 26 LTS (`.nvmrc`; run `source ~/.nvm/nvm.sh && nvm use` first, the shell default is Node 16).
+- `output: "export"`: fully static, `out/` is served by Cloudflare Workers static assets (`wrangler.jsonc`). Keep it static (no server actions, route handlers, middleware, `next/image` optimization) unless the user decides otherwise.
+- Security: React and Next are pinned exact. Before upgrading, check advisories:
+  `curl -s "https://api.github.com/advisories?ecosystem=npm&affects=next&per_page=10"` (also `react-server-dom-webpack`), then `npm audit`.
+
+## Content
+- `content/profile.ts`: three "tenants" (roles), in the user's priority order: Senior Fullstack Engineer (`/`, main page), Frontend Lead (`/lead`), Senior Frontend Engineer (`/frontend`). Facts come only from the three CVs in `../InterviewSpecs/` (`NguyenTuanThanh_CV_Fullstack.html`, `NguyenTuanThanh_CV_FrontendLead.html`, `NguyenTuanThanh_Frontend_CV.html`); never invent claims or numbers.
+- `content/chat.ts`: scripted answers for the hero "Ask my portfolio" console (CV facts only). Free text is keyword-matched to a prompt, else a fallback. No real LLM: the user decided (2026-11-19) to keep it scripted, so don't propose wiring DeepSeek in again unless they ask. If they do, proxy it through a Cloudflare Worker with Turnstile + rate/budget limits.
+- `content/apps.ts`: the App Store (`/apps`, `/apps/[slug]`). Currently JobRadar and DualMouse only (user's choice). Facts from `../JobRadar` and `../DualMouse` READMEs/source. `price: null` = "Coming soon"; the Get sheet then offers a launch-notify mailto. Paid downloads are undecided: set `price` + `checkoutUrl` when the user picks a payment provider.
+- Assets: `public/apps/<slug>/icon.png` (from each app's `AppIcon-1024.png`), JobRadar screenshots are real captures of its local UI (`node server.js`, port 4646). CV PDFs in `public/cv/` are copies from ~/Downloads.
+- LiveCaption is not on the public site.
+
+## Design
+- The user rejected a quiet CV-style first version: the site must look like senior FE showcase work (rich, interactive, modern). See memory `portfolio-must-showcase-fe-craft`.
+- Brand comes from the app icons: indigo night background, indigo `--indigo`, mint, amber/orange. Dark by default, light toggle (`data-theme` on `<html>`, set before paint in `app/layout.tsx`, saved in localStorage).
+- Role switch swaps content in place (`history.replaceState`); `--accent` is mint for Fullstack, indigo for Lead, orange for Frontend. The 4th Work tile differs per role: pipeline demo (Fullstack), team rule book (Lead), virtualized 10k-message list (Frontend).
+- Hero: Be Vietnam Pro name + the chat console (`components/home/ChatConsole.tsx`): AG-UI-style events (Events tab), bursty chunks smoothed by `useTypewriter` (`components/lib/stream.ts`), tool calls render generative UI cards.
+- Work section: live demos in `components/home/Demos.tsx` (embed SDK, multi-tenant with RTL, typewriter buffer, team rule book / fullstack pipeline). Demo content is illustrative and labelled as such; never show real company code.
+- Motion via `motion/react` inside `<MotionConfig reducedMotion="user">`. Chat streaming still runs with Reduce Motion (it's content, not decoration); the user's Mac has Reduce Motion on.
+- Icons: `lucide-react` (no brand icons; GitHub/LinkedIn are inline SVG in `components/site/icons.tsx`).
+
+## Verify
+`npm run lint && npm run build`. Screenshot with headless Chrome via CDP (emulate `prefers-reduced-motion: no-preference`, headless reports reduce). Check 1440 and 390 wide, dark and light, and that the console streams text (Strict Mode double-runs effects in dev).
