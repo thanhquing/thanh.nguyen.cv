@@ -1,12 +1,15 @@
 # thanh.nguyen.cv — CLAUDE.md
 
-Personal portfolio + App Store for kimthanh.com. GitHub: github.com/thanhquing/thanh.nguyen.cv (push via the `thanhquing.github.com` SSH host alias). Reply to the user in Vietnamese; page copy is English.
+Personal portfolio + App Store for kimthanhsoft.com (the user's domain; earlier notes said kimthanh.com by mistake). GitHub: github.com/thanhquing/thanh.nguyen.cv (push via the `thanhquing.github.com` SSH host alias). Reply to the user in Vietnamese; page copy is English.
 
 @AGENTS.md
 
 ## Stack
 - Next.js 16 (App Router), React 19, TypeScript, CSS Modules. Node 26 LTS (`.nvmrc`; run `source ~/.nvm/nvm.sh && nvm use` first, the shell default is Node 16).
-- `output: "export"`: fully static, `out/` is served by Cloudflare Workers static assets (`wrangler.jsonc`). Keep it static (no server actions, route handlers, middleware, `next/image` optimization) unless the user decides otherwise.
+- `output: "export"`: fully static, `out/` is served by Cloudflare Workers static assets (`wrangler.jsonc`), live at https://kimthanhsoft.com (+ www) as custom domains.
+- Deploy: this Mac's default wrangler login is the user's WORK Cloudflare account. The portfolio lives in the personal account (thanhquing@gmail.com, `account_id` pinned in `wrangler.jsonc`), whose login is kept separately. Always deploy with
+  `source ~/.nvm/nvm.sh && nvm use && npm run build && XDG_CONFIG_HOME=$HOME/.wrangler-personal npx wrangler@latest deploy`.
+  Never `wrangler logout` the work account. The kimthanhsoft.com zone also holds `*.dev.tableqr` DNS records for another project: don't touch them. Keep it static (no server actions, route handlers, middleware, `next/image` optimization) unless the user decides otherwise.
 - Security: React and Next are pinned exact. Before upgrading, check advisories:
   `curl -s "https://api.github.com/advisories?ecosystem=npm&affects=next&per_page=10"` (also `react-server-dom-webpack`), then `npm audit`.
 

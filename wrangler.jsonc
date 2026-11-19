@@ -1,10 +1,19 @@
 // Cloudflare Workers, static assets only (no Worker script): serves the `next build` output.
-// /fullstack is served from out/fullstack.html by the default html_handling.
+// /lead and /frontend are served from out/lead.html and out/frontend.html by the default html_handling.
+// Custom domains: Cloudflare creates the DNS records and certificates on deploy.
 {
   "name": "thanh-nguyen-cv",
+  // Personal account (thanhquing@gmail.com), which owns kimthanhsoft.com. Pinned so a deploy
+  // can never land in another logged-in account.
+  "account_id": "527336c1902716e021ee0b4781a05579",
   "compatibility_date": "2026-11-19",
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    { "pattern": "kimthanhsoft.com", "custom_domain": true },
+    { "pattern": "www.kimthanhsoft.com", "custom_domain": true }
+  ],
+  "workers_dev": false
 }

@@ -81,7 +81,7 @@ export function SiteNav({ children, store = false }: { children?: React.ReactNod
         <Link href="/" className={s.brand} aria-label="Nguyen Tuan Thanh, home">
           <Mark />
           <span>
-            kimthanh<span className={s.brandDim}>{store ? " apps" : ".com"}</span>
+            kimthanhsoft<span className={s.brandDim}>{store ? " apps" : ".com"}</span>
           </span>
         </Link>
 
