@@ -58,6 +58,45 @@ const earlyJob: Job = {
   stack: "React, Redux, Java Spring",
 };
 
+const projects = {
+  homemeta: {
+    title: "HomeMeta",
+    period: "Dec 2021 – Oct 2024",
+    links: ["homemeta.io"],
+    points: [
+      "Frontend Lead for a US real estate platform. Turned requirements into technical specs and assigned frontend tasks across property analysis, mapping and campaign management. Built features with React, TypeScript, React Query and Zustand.",
+    ],
+  },
+  crowdclip: {
+    title: "CrowdClip",
+    period: "Jun 2020 – Dec 2022",
+    links: ["crowdclip.com"],
+    points: [
+      "Led frontend development for a video editor that lets users create and share clips featuring specific players. Built editing features with React, Redux and Konva.js.",
+    ],
+  },
+  serif: {
+    title: "Serif",
+    period: "Dec 2020 – Dec 2021",
+    points: ["Led React development for live streaming, video calls, chat and user matching with Agora and Socket.IO."],
+  },
+  tokuResponsum: {
+    title: "Toku and Responsum Health",
+    points: [
+      "Worked across web and mobile: built the web apps with React and Angular, and the iOS and Android apps with React Native.",
+    ],
+  },
+};
+
+const hdwebsoftBase = {
+  company: "HDWEBSOFT",
+  kind: "Software outsourcing",
+  period: "2019 – 2024",
+  role: "Frontend Developer, then Frontend Tech Lead",
+  team: "Team of 12+",
+  stack: "React, TypeScript, Next.js, Gatsby, Angular, React Native, Redux, Zustand, React Query, Konva.js, Socket.IO, Agora",
+};
+
 const lead: Tenant = {
   id: "lead",
   path: "/lead",
@@ -66,14 +105,14 @@ const lead: Tenant = {
   headline: "I lead frontend teams and build real-time AI interfaces with React and Next.js.",
   contactTitle: "Looking for a frontend lead?",
   summary:
-    "Frontend lead with 8+ years building React and Next.js products, including 5+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
+    "Frontend lead with 8+ years building React and Next.js products, including 3+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
   cv: "/cv/NguyenTuanThanh_FrontendLead.pdf",
   jobs: [
     {
       company: "PT Ringkas Asia Technology",
       kind: "Fintech and AI",
       period: "2024 – now",
-      role: "Senior Frontend Engineer",
+      role: "Senior Software Engineer",
       team: "Cross-functional team of 20+ across frontend, backend, AI, DevOps and QA",
       groups: [
         {
@@ -104,38 +143,36 @@ const lead: Tenant = {
         "React, Next.js, TypeScript, Vite, Zustand, React Query, Tailwind CSS, SSE, GraphQL, Node.js, PostgreSQL, Python, AWS, Serverless, Sentry",
     },
     {
-      company: "HDWEBSOFT",
-      kind: "Software outsourcing",
-      period: "2019 – 2024",
-      role: "Frontend Tech Lead",
-      team: "Team of 12+",
-      products:
-        "HomeMeta (real estate), CrowdClip (event video), Responsum Health (healthcare), Airmason (HR SaaS), eWebinar (webinar SaaS), Toku (cloud communications)",
+      ...hdwebsoftBase,
       groups: [
         {
           points: [
-            "Led a frontend team of 12+ across six client products: task planning, onboarding and day-to-day technical guidance.",
-            "Owned frontend architecture and technical direction, chose core technologies and set codebase practices across projects.",
-            "Mentored junior and mid-level engineers through code reviews and pairing.",
-            "Delivered server-rendered and statically generated pages with Next.js and Gatsby for eWebinar and Airmason, where SEO and first-load speed mattered.",
-            "On Toku and Responsum Health, built the web apps with React and Angular and the iOS and Android apps with React Native.",
-            "Introduced shared conventions: code-review guidelines, reusable component patterns and state-management standards (Redux, later Zustand).",
+            "Led a frontend team of 12+ across six client products: task planning, onboarding, and mentoring junior and mid-level engineers through code reviews and pairing.",
+            "Owned frontend architecture and technical direction, and introduced shared conventions across projects: code-review guidelines, reusable component patterns and state-management standards (Redux, later Zustand).",
             "Turned business requirements into estimates and delivery plans with BAs, backend leads and the company's US-based partner.",
+            "Delivered server-rendered and statically generated pages with Next.js and Gatsby for eWebinar and Airmason, where SEO and first-load speed mattered.",
           ],
         },
+        {
+          ...projects.homemeta,
+          points: [
+            "Frontend Lead for a US real estate platform, team of 12. Wrote technical specs, estimated and assigned frontend tasks across property analysis, mapping and campaign management. React, TypeScript, React Query, Zustand.",
+          ],
+        },
+        { ...projects.crowdclip, points: ["Led a team of 4 building a video editor that lets users create and share clips featuring specific players. React, Redux, Konva.js."] },
+        { ...projects.serif, points: ["Led a team of 5 on live streaming, video calls, chat and user matching with Agora and Socket.IO."] },
+        { ...projects.tokuResponsum, points: ["Built the web apps with React and Angular, and the iOS and Android apps with React Native."] },
       ],
-      stack:
-        "React, Next.js, Angular, React Native, Gatsby, Redux, Zustand, Tailwind CSS, GraphQL, AWS, Serverless",
     },
     earlyJob,
   ],
   skills: [
-    ["Leadership", "Leading a 12+ engineer team, mentoring, code-review standards, technical direction, estimation and delivery planning, stakeholder communication"],
+    ["Leadership", "Leading 12+ engineers, mentoring, code-review standards, delivery planning"],
     ["AI engineering", "Claude Code, Codex, Cursor; CLAUDE.md / AGENTS.md rule books, agent skills, AI code review, lint-enforced conventions"],
     ["Frontend", "React, Next.js, Remix, Vite, React Native, Angular, Chrome extensions"],
-    ["State and data", "React Query, Zustand, Redux Toolkit, Apollo Client, SSE streaming"],
+    ["State and data", "React Query, Zustand, Redux (Toolkit, Saga), Apollo Client, SSE streaming"],
     ["Architecture", "Feature-Sliced Design, multi-tenant theming, embeddable iframe SDKs, API contract design"],
-    ["Performance", "Code splitting, lazy loading, list virtualization, render optimization, bundle-size budgets, caching"],
+    ["Performance", "Code splitting, lazy loading, virtualization, render optimization, bundle budgets"],
     ["Quality and security", "Vitest, Testing Library, Sentry, GTM, Mixpanel, XSS hardening, secure token handling"],
     ["UI", "Tailwind CSS, shadcn/ui, MUI, Ant Design, Styled Components"],
     ["Backend and cloud", "Node.js, NestJS, GraphQL, PostgreSQL, Redis, SQS, FastAPI, AWS, Serverless"],
@@ -151,14 +188,14 @@ const frontend: Tenant = {
   headline: "I build fast, real-time React interfaces, from embeddable SDKs to production AI chat.",
   contactTitle: "Need a senior frontend engineer?",
   summary:
-    "Senior frontend engineer with 8+ years in React and TypeScript, shipping AI and fintech products end to end, from embeddable SDKs to production chat UIs, plus web and React Native apps for international clients. I specialise in real-time streaming interfaces, rendering performance, bundle size, reliability and frontend architecture. After leading a frontend team, I'm deliberately on the hands-on track, owning the hard technical problems.",
+    "Senior frontend engineer with 8+ years in React and TypeScript, shipping AI and fintech products end to end, from embeddable SDKs to production chat UIs, plus web and React Native apps for international clients. I specialise in real-time streaming interfaces, rendering performance, bundle size, reliability and frontend architecture. Former frontend team lead, now focused on hands-on engineering.",
   cv: "/cv/NguyenTuanThanh_Frontend.pdf",
   jobs: [
     {
       company: "PT Ringkas Asia Technology",
       kind: "Fintech and AI",
       period: "2024 – now",
-      role: "Senior Frontend Engineer",
+      role: "Senior Software Engineer",
       team: "Cross-functional team of 20+ across frontend, backend, AI, DevOps and QA",
       groups: [
         {
@@ -187,25 +224,14 @@ const frontend: Tenant = {
         "React, Next.js, TypeScript, Vite, Zustand, React Query, Tailwind CSS, SSE, GraphQL, Node.js, PostgreSQL, Python, AWS, Serverless, Sentry",
     },
     {
-      company: "HDWEBSOFT",
-      kind: "Software outsourcing",
-      period: "2019 – 2024",
-      role: "Frontend Tech Lead",
-      team: "Team of 12+",
-      products:
-        "HomeMeta (real estate), CrowdClip (event video), Responsum Health (healthcare), Airmason (HR SaaS), eWebinar (webinar SaaS), Toku (cloud communications)",
+      ...hdwebsoftBase,
       groups: [
-        {
-          points: [
-            "Owned frontend architecture and technical direction, chose core technologies and set codebase practices.",
-            "Translated business requirements into scalable technical solutions with BAs and backend leads.",
-            "Maintained engineering standards through code reviews and hands-on guidance.",
-            "On Toku and Responsum Health, built the web apps with React and Angular and the iOS and Android apps with React Native.",
-          ],
-        },
+        { points: ["Owned frontend architecture and code reviews for a team of 12+ engineers."] },
+        projects.homemeta,
+        projects.crowdclip,
+        projects.serif,
+        projects.tokuResponsum,
       ],
-      stack:
-        "React, Next.js, Angular, React Native, Gatsby, Redux, Zustand, Tailwind CSS, GraphQL, AWS, Serverless",
     },
     {
       company: "Continuous Improvement Consulting",
@@ -244,75 +270,66 @@ const fullstack: Tenant = {
   headline: "I ship web products end to end, from database and API design to the UI people use.",
   contactTitle: "Need someone who ships end to end?",
   summary:
-    "Senior fullstack engineer with 8+ years building and shipping web products end to end, from database and API design to UI, deployment and production monitoring. Strongest on the frontend with React and TypeScript, and comfortable on the backend with Node.js, Python, PostgreSQL and AWS. My recent work is fintech products and AI chat clients used by partners and customers across Indonesia and Saudi Arabia. Former tech lead of a 12+ engineer team, now focused on hands-on engineering.",
+    "Senior fullstack engineer with 8+ years in software development. At Ringkas I build the Node.js APIs and React applications that borrowers and operations teams use throughout the mortgage process in Indonesia and Saudi Arabia, and the AI chat clients of Pillarlab AI. Before that I led a team of 12+ engineers at HDWEBSOFT.",
   cv: "/cv/NguyenTuanThanh_Fullstack.pdf",
   jobs: [
     {
       company: "PT Ringkas Asia Technology",
       kind: "Fintech and AI",
       period: "2024 – now",
-      role: "Senior Fullstack Engineer",
+      role: "Senior Software Engineer",
       team: "Cross-functional team of 20+ across frontend, backend, AI, DevOps and QA",
       groups: [
+        {
+          title: "Mortgage platform for Indonesia and Saudi Arabia",
+          links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
+          points: [
+            "Built GraphQL APIs in Node.js on AWS Lambda for mortgage applications. Implemented access controls and business rules, wrote PostgreSQL migrations, and covered backend changes with unit tests.",
+            "Built React and TypeScript features for the borrower application and the CRM used by mortgage operations teams, including document, KYC and consent flows on AWS S3.",
+            "Delivered Saudi Arabia features with partners ROSHN and SNB, separating Saudi-specific workflows from code shared with Indonesia so each market releases independently. Defined API contracts with backend engineers.",
+          ],
+        },
         {
           title: "Pillarlab AI, Ringkas's AI unit",
           period: "Since March 2026",
           links: ["app.pillarlab.ai", "RISA AI webchat", "Program Chat SDK"],
           points: [
-            "Built the real-time streaming web clients (SSE) for our AI chat products, and contributed to the Python backend services behind them.",
-            "Built a multi-tenant web platform and an embeddable chat SDK (about 22 KB) that partner companies run on their own websites.",
-            "Drove performance, security and reliability improvements across frontend and backend.",
-          ],
-        },
-        {
-          title: "Mortgage platform for Indonesia and Saudi Arabia",
-          links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
-          points: [
-            "Developed fullstack features for the mortgage platform across Indonesia and Saudi Arabia, working with partners ROSHN and SNB.",
-            "Built and maintained Node.js and GraphQL APIs on AWS serverless with PostgreSQL: business logic, access control, migrations and unit tests.",
-            "Built customer-facing and internal web apps, and integrated AWS services for document storage and processing.",
-            "Worked with product, design and QA from requirements to release, and defined API contracts across teams.",
+            "Built the AI chat client for Pillarlab AI and RISA on AG-UI over server-sent events: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program.",
+            "Built the Program Chat SDK, an iframe embed of about 22 KB that partners such as Honda run on their own websites.",
+            "Owned frontend performance (lazy routes, history pagination, React Query) and XSS hardening of model output.",
           ],
         },
       ],
       stack:
-        "React, Next.js, TypeScript, Node.js, Python, GraphQL, FastAPI, PostgreSQL, Redis, AWS (Lambda, S3, SQS, EC2, CloudFront), Serverless, Docker, Sentry",
+        "React, Next.js, TypeScript, Node.js, GraphQL, PostgreSQL, Redis, AWS (Lambda, S3, SQS, EC2, CloudFront), Serverless Framework, Docker, Sentry",
     },
     {
-      company: "HDWEBSOFT",
-      kind: "Software outsourcing",
-      period: "2019 – 2024",
-      role: "Frontend Tech Lead",
-      team: "Team of 12+",
-      products:
-        "HomeMeta (real estate), CrowdClip (event video), Responsum Health (healthcare), Airmason (HR SaaS), eWebinar (webinar SaaS), Toku (cloud communications)",
+      ...hdwebsoftBase,
       groups: [
         {
           points: [
-            "Led a team of 12+ engineers delivering web products for international clients in real estate, healthcare, HR and communications.",
-            "Owned technical direction and architecture: chose core technologies, set practices, ran code reviews and mentored engineers.",
-            "Turned business requirements into scalable solutions with BAs and backend leads, working on GraphQL and REST APIs on AWS serverless.",
-            "On Toku and Responsum Health, built the web apps with React and Angular and the iOS and Android apps with React Native.",
+            "Led architecture and code reviews for a team of 12+ engineers. Worked with business analysts and backend leads to define API contracts and estimate delivery.",
           ],
         },
+        projects.homemeta,
+        projects.crowdclip,
+        projects.serif,
+        projects.tokuResponsum,
       ],
-      stack:
-        "React, Next.js, Angular, React Native, Gatsby, Redux, Zustand, Tailwind CSS, GraphQL, Node.js, AWS, Serverless",
     },
     earlyJob,
   ],
   skills: [
-    ["Main stack", "React, TypeScript, Node.js, Python, also JavaScript and SQL"],
+    ["Main stack", "Node.js, React, Next.js, TypeScript, JavaScript"],
     ["Backend core", "REST and GraphQL API design, data modelling, SQL, auth and access control, caching, background jobs"],
     ["Frontend", "React, Next.js, Angular, React Native, Vite, React Query, Zustand, Redux, Tailwind CSS, shadcn/ui"],
-    ["Node.js", "Express, Apollo Server, REST APIs, serverless functions"],
-    ["Python", "FastAPI, Pydantic, SQLAlchemy, Alembic, asyncio"],
-    ["AI products", "Streaming chat UIs over SSE, LLM API integration"],
+    ["Node.js", "Express, Apollo Server (GraphQL), REST APIs, Serverless Framework on AWS Lambda"],
+    ["AI products", "Streaming chat UIs (SSE, AG-UI), generative UI, embeddable chat SDK, LLM API integration"],
     ["Data", "PostgreSQL, Redis"],
-    ["Cloud and DevOps", "AWS (Lambda, S3, SQS, EC2, CloudFront, RDS), Serverless Framework, Docker, GitLab"],
-    ["AI tooling", "Claude Code, Codex, Cursor; shared agent rule books, AI code review, lint-enforced conventions"],
+    ["Cloud and DevOps", "AWS (Lambda, S3, SQS, EC2, CloudFront, RDS), Docker, Git, GitLab"],
+    ["AI tooling", "Claude Code, Codex: AI code review, shared repository instructions, lint-enforced conventions"],
     ["Quality and security", "Jest, Vitest, Testing Library, Sentry, authentication and RBAC, XSS hardening"],
-    ["Also used", "NestJS, Sequelize, Remix, MongoDB, LangGraph"],
+    ["Also used", "NestJS, Python (FastAPI, LangGraph), Sequelize, Remix, MongoDB"],
   ],
 };
 

@@ -51,7 +51,7 @@ const common = (tenant: TenantId): Prompt[] => [
       {
         type: "text",
         text: {
-          lead: "8+ years, all on React products. Five of them leading a frontend team of 12+ at HDWEBSOFT, and since October 2024 at Ringkas, a fintech and AI company:",
+          lead: "8+ years, all on React products: from frontend developer to leading a frontend team of 12+ at HDWEBSOFT, and since October 2024 at Ringkas, a fintech and AI company:",
           frontend:
             "8+ years with React and TypeScript: web and React Native apps for international clients at HDWEBSOFT, then AI and fintech products at Ringkas since October 2024:",
           fullstack: "8+ years shipping web products, from an outsourcing company where I led a 12+ engineer team to fintech and AI at Ringkas:",
@@ -71,7 +71,7 @@ const common = (tenant: TenantId): Prompt[] => [
           lead: "React, Next.js and TypeScript every day, with React Query and Zustand for state. Around that: architecture, performance and the AI tooling my team works with.",
           frontend:
             "React, Next.js and TypeScript, with React Query and Zustand for state and Tailwind for UI. Plus React Native for mobile, and enough Node.js to ship the API side when needed.",
-          fullstack: "React and TypeScript on the front, Node.js and Python on the back, PostgreSQL and AWS underneath.",
+          fullstack: "React, Next.js and TypeScript on the front, Node.js and GraphQL on the back, PostgreSQL and AWS underneath.",
         }[tenant],
       },
       { type: "tool", name: "show_stack", card: { kind: "stack" } },
@@ -195,7 +195,7 @@ export const prompts: Record<TenantId, Prompt[]> = {
       answer: [
         {
           type: "text",
-          text: "Real-time streaming web clients over SSE for our AI chat products, plus work on the Python services behind them. Also a multi-tenant web platform and an embeddable chat SDK of about 22 KB that partner companies run on their own sites.",
+          text: "The AI chat client for Pillarlab AI and RISA, on AG-UI over SSE: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program, and the Program Chat SDK, an iframe embed of about 22 KB, runs on partner sites such as Honda.",
         },
         { type: "tool", name: "show_projects", card: pillarlabProjects },
       ],
@@ -203,11 +203,11 @@ export const prompts: Record<TenantId, Prompt[]> = {
     {
       id: "backend",
       label: "What backend work have you done?",
-      keywords: ["backend", "api", "node", "python", "database", "sql", "aws", "serverless", "graphql"],
+      keywords: ["backend", "api", "node", "database", "sql", "postgres", "aws", "lambda", "serverless", "graphql"],
       answer: [
         {
           type: "text",
-          text: "On the mortgage platform for Indonesia and Saudi Arabia I build and maintain Node.js and GraphQL APIs on AWS serverless with PostgreSQL: business logic, access control, migrations and unit tests. I also integrated AWS services for document storage and processing, and contribute to Python services with FastAPI.",
+          text: "On the mortgage platform for Indonesia and Saudi Arabia I build GraphQL APIs in Node.js on AWS Lambda: access controls, business rules, PostgreSQL migrations and unit tests. I also built document, KYC and consent flows on AWS S3, and helped separate Saudi-specific workflows from the code shared with Indonesia so each market releases independently.",
         },
         {
           type: "tool",
