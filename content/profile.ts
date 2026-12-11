@@ -64,7 +64,7 @@ const projects = {
     period: "Dec 2021 – Oct 2024",
     links: ["homemeta.io"],
     points: [
-      "Frontend Lead for a US real estate platform. Turned requirements into technical specs and assigned frontend tasks across property analysis, mapping and campaign management. Built features with React, TypeScript, React Query and Zustand.",
+      "Frontend Lead for a US real estate SaaS platform with analytics dashboards. Turned requirements into technical specs and assigned frontend tasks across property analysis, mapping and campaign management. Built features with React, TypeScript, React Query and Zustand.",
     ],
   },
   crowdclip: {
@@ -72,7 +72,7 @@ const projects = {
     period: "Jun 2020 – Dec 2022",
     links: ["crowdclip.com"],
     points: [
-      "Led frontend development for a video editor that lets users create and share clips featuring specific players. Built editing features with React, Redux and Konva.js.",
+      "Led frontend development for a SaaS video editing platform that lets users create and share clips featuring specific players. Built editing features with React, Redux and Konva.js.",
     ],
   },
   serif: {
@@ -80,10 +80,18 @@ const projects = {
     period: "Dec 2020 – Dec 2021",
     points: ["Led React development for live streaming, video calls, chat and user matching with Agora and Socket.IO."],
   },
-  tokuResponsum: {
-    title: "Toku and Responsum Health",
+  toku: {
+    title: "Toku",
+    links: ["tokusystems.com"],
     points: [
-      "Worked across web and mobile: built the web apps with React and Angular, and the iOS and Android apps with React Native.",
+      "Built a SaaS platform with CRM dashboards for the oil and gas industry using React and Angular.",
+    ],
+  },
+  responsum: {
+    title: "Responsum Health",
+    links: ["responsumhealth.com"],
+    points: [
+      "Built the iOS and Android apps with React Native for a healthcare platform serving clinics.",
     ],
   },
 };
@@ -105,7 +113,7 @@ const lead: Tenant = {
   headline: "I lead frontend teams and build real-time AI interfaces with React and Next.js.",
   contactTitle: "Looking for a frontend lead?",
   summary:
-    "Frontend lead with 8+ years building React and Next.js products, including 3+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
+    "Frontend lead with 8+ years building SaaS products in React and Next.js, including 3+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, CRM dashboards, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
   cv: "/cv/NguyenTuanThanh_FrontendLead.pdf",
   jobs: [
     {
@@ -130,7 +138,7 @@ const lead: Tenant = {
           ],
         },
         {
-          title: "Mortgage platform for Indonesia and Saudi Arabia",
+          title: "SaaS mortgage platform for Indonesia and Saudi Arabia",
           links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
           points: [
             "Delivered mortgage features for Saudi Arabia with partners ROSHN and SNB, gradually splitting country-specific code out of the legacy shared base so each market ships independently.",
@@ -156,12 +164,13 @@ const lead: Tenant = {
         {
           ...projects.homemeta,
           points: [
-            "Frontend Lead for a US real estate platform, team of 12. Wrote technical specs, estimated and assigned frontend tasks across property analysis, mapping and campaign management. React, TypeScript, React Query, Zustand.",
+            "Frontend Lead for a US real estate SaaS platform with analytics dashboards, team of 12. Wrote technical specs, estimated and assigned frontend tasks across property analysis, mapping and campaign management. React, TypeScript, React Query, Zustand.",
           ],
         },
-        { ...projects.crowdclip, points: ["Led a team of 4 building a video editor that lets users create and share clips featuring specific players. React, Redux, Konva.js."] },
+        { ...projects.crowdclip, points: ["Led a team of 4 building a SaaS video editing platform that lets users create and share clips featuring specific players. React, Redux, Konva.js."] },
         { ...projects.serif, points: ["Led a team of 5 on live streaming, video calls, chat and user matching with Agora and Socket.IO."] },
-        { ...projects.tokuResponsum, points: ["Built the web apps with React and Angular, and the iOS and Android apps with React Native."] },
+        { ...projects.toku, points: ["Built a SaaS platform with CRM dashboards for the oil and gas industry using React and Angular."] },
+        { ...projects.responsum, points: ["Built the iOS and Android apps with React Native for a healthcare platform serving clinics."] },
       ],
     },
     earlyJob,
@@ -188,7 +197,7 @@ const frontend: Tenant = {
   headline: "I build fast, real-time React interfaces, from embeddable SDKs to production AI chat.",
   contactTitle: "Need a senior frontend engineer?",
   summary:
-    "Senior frontend engineer with 8+ years in React and TypeScript, shipping AI and fintech products end to end, from embeddable SDKs to production chat UIs, plus web and React Native apps for international clients. I specialise in real-time streaming interfaces, rendering performance, bundle size, reliability and frontend architecture. Former frontend team lead, now focused on hands-on engineering.",
+    "Senior frontend engineer with 8+ years in React and TypeScript, shipping SaaS products end to end, from AI chat platforms and CRM dashboards to embeddable SDKs, plus web and React Native apps for international clients. I specialise in real-time streaming interfaces, rendering performance, bundle size, reliability and frontend architecture. Former frontend team lead, now focused on hands-on engineering.",
   cv: "/cv/NguyenTuanThanh_Frontend.pdf",
   jobs: [
     {
@@ -211,7 +220,7 @@ const frontend: Tenant = {
           ],
         },
         {
-          title: "Mortgage platform for Indonesia and Saudi Arabia",
+          title: "SaaS fintech platform for Indonesia and Saudi Arabia",
           links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
           points: [
             "Delivered mortgage features for Saudi Arabia with partners ROSHN and SNB, gradually splitting country-specific code out of the legacy shared base so each market ships independently.",
@@ -230,7 +239,8 @@ const frontend: Tenant = {
         projects.homemeta,
         projects.crowdclip,
         projects.serif,
-        projects.tokuResponsum,
+        projects.toku,
+        projects.responsum,
       ],
     },
     {
@@ -270,7 +280,7 @@ const fullstack: Tenant = {
   headline: "I ship web products end to end, from database and API design to the UI people use.",
   contactTitle: "Need someone who ships end to end?",
   summary:
-    "Senior fullstack engineer with 8+ years in software development. At Ringkas I build the Node.js APIs and React applications that borrowers and operations teams use throughout the mortgage process in Indonesia and Saudi Arabia, and the AI chat clients of Pillarlab AI. Before that I led a team of 12+ engineers at HDWEBSOFT.",
+    "Senior fullstack engineer with 8+ years building SaaS products. At Ringkas I build the Node.js APIs and React applications that borrowers and operations teams use throughout the mortgage process in Indonesia and Saudi Arabia, and the AI chat clients of Pillarlab AI. Before that I led a team of 12+ engineers at HDWEBSOFT.",
   cv: "/cv/NguyenTuanThanh_Fullstack.pdf",
   jobs: [
     {
@@ -281,11 +291,11 @@ const fullstack: Tenant = {
       team: "Cross-functional team of 20+ across frontend, backend, AI, DevOps and QA",
       groups: [
         {
-          title: "Mortgage platform for Indonesia and Saudi Arabia",
+          title: "SaaS mortgage platform for Indonesia and Saudi Arabia",
           links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
           points: [
             "Built GraphQL APIs in Node.js on AWS Lambda for mortgage applications. Implemented access controls and business rules, wrote PostgreSQL migrations, and covered backend changes with unit tests.",
-            "Built React and TypeScript features for the borrower application and the CRM used by mortgage operations teams, including document, KYC and consent flows on AWS S3.",
+            "Built React and TypeScript features for the borrower application and the internal CRM dashboard used by mortgage operations teams, including document, KYC and consent flows on AWS S3.",
             "Delivered Saudi Arabia features with partners ROSHN and SNB, separating Saudi-specific workflows from code shared with Indonesia so each market releases independently. Defined API contracts with backend engineers.",
           ],
         },
@@ -294,7 +304,7 @@ const fullstack: Tenant = {
           period: "Since March 2026",
           links: ["app.pillarlab.ai", "RISA AI webchat", "Program Chat SDK"],
           points: [
-            "Built the AI chat client for Pillarlab AI and RISA on AG-UI over server-sent events: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program.",
+            "Built the AI chat client for Pillarlab AI SaaS platform and RISA on AG-UI over server-sent events: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program.",
             "Built the Program Chat SDK, an iframe embed of about 22 KB that partners such as Honda run on their own websites.",
             "Owned frontend performance (lazy routes, history pagination, React Query) and XSS hardening of model output.",
           ],
@@ -314,7 +324,8 @@ const fullstack: Tenant = {
         projects.homemeta,
         projects.crowdclip,
         projects.serif,
-        projects.tokuResponsum,
+        projects.toku,
+        projects.responsum,
       ],
     },
     earlyJob,
