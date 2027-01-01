@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { Moon, Store, Sun } from "lucide-react";
-import { tenantList, type TenantId } from "@/content/profile";
+import { person, tenantList, type TenantId } from "@/content/profile";
 import s from "./site.module.css";
 
 // The theme lives on <html data-theme> (set before paint in layout.tsx); CSS picks the icon.
@@ -77,10 +77,10 @@ export function SiteNav({ children, store = false }: { children?: React.ReactNod
   return (
     <header className={s.nav} data-scrolled={scrolled}>
       <div className={`container ${s.navInner}`}>
-        <Link href="/" className={s.brand} aria-label="thanh.nguyen.cv, home">
+        <Link href="/" className={s.brand} aria-label={`${person.latinName}, home`}>
           <img src="/brand/mark.svg" alt="" width={32} height={32} className={s.brandMark} />
           <span>
-            thanh.nguyen<span className={s.brandDim}>.cv</span>
+            {person.latinName}
             {store && <span className={s.brandApps}>Apps</span>}
           </span>
         </Link>
