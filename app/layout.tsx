@@ -17,7 +17,7 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kimthanhsoft.com"),
-  title: "Nguyen Tuan Thanh",
+  title: "Thanh Nguyen",
   description: "Senior fullstack engineer in Ho Chi Minh City, strongest on React and Next.js.",
 };
 

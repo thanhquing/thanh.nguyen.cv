@@ -115,7 +115,7 @@ export function SiteFooter() {
   return (
     <footer className={s.footer}>
       <div className={`container ${s.footerInner}`}>
-        <span>© {new Date().getFullYear()} Nguyễn Tuấn Thanh</span>
+        <span>© {new Date().getFullYear()} Thanh Nguyen</span>
         <span className={s.footerDim}>Built with Next.js, React and Motion. Static, served from Cloudflare.</span>
       </div>
     </footer>

@@ -60,7 +60,7 @@ export function StoreHome() {
       <main className={`container ${st.store}`}>
         <motion.header className={st.storeHead} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, ease }}>
           <span className={st.kicker}>
-            <Sparkles size={15} /> Apps by Nguyễn Tuấn Thanh
+            <Sparkles size={15} /> Apps by Thanh Nguyen
           </span>
           <h1>Small Mac apps that do one job well.</h1>
           <p>Each one started as a problem of my own. Native where it matters, light on your Mac, and your data stays on it.</p>

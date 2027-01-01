@@ -3,7 +3,7 @@ import Home from "@/components/home/Home";
 import { tenants } from "@/content/profile";
 
 export const metadata: Metadata = {
-  title: "Nguyen Tuan Thanh, Frontend Lead",
+  title: "Thanh Nguyen, Frontend Lead",
   description: tenants.lead.summary,
   alternates: { canonical: "/lead" },
 };

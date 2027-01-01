@@ -4,7 +4,7 @@ import { tenants } from "@/content/profile";
 
 // Main page: Senior Fullstack Engineer. Other roles: /lead, /frontend.
 export const metadata: Metadata = {
-  title: "Nguyen Tuan Thanh, Senior Fullstack Engineer",
+  title: "Thanh Nguyen, Senior Fullstack Engineer",
   description: tenants.fullstack.summary,
   alternates: { canonical: "/" },
 };

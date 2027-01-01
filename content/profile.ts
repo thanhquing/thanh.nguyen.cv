@@ -1,4 +1,4 @@
-// All facts come from the user's three CVs in ../InterviewSpecs (NguyenTuanThanh_CV_FrontendLead.html,
+// All facts come from the user's three CVs in ../InterviewSpecs/CV/chung (NguyenTuanThanh_CV_FrontendLead.html,
 // NguyenTuanThanh_Frontend_CV.html, NguyenTuanThanh_CV_Fullstack.html). Don't add claims that aren't in them.
 
 export type TenantId = "fullstack" | "lead" | "frontend";
@@ -28,8 +28,8 @@ export type Tenant = {
 };
 
 export const person = {
-  name: "Nguyễn Tuấn Thanh",
-  latinName: "Nguyen Tuan Thanh",
+  name: "Thanh Nguyen",
+  latinName: "Ethan Nguyen",
   avatar: "/me/avatar.jpg",
   city: "Ho Chi Minh City, Vietnam",
   shortCity: "Ho Chi Minh City",
@@ -45,13 +45,12 @@ const earlyJob: Job = {
   company: "Continuous Improvement Consulting",
   kind: "Consulting",
   period: "2018",
-  role: "Frontend Developer",
+  role: "Software Engineer",
   products: "VFCS (vfcs.vn)",
   groups: [
     {
       points: [
-        "Built core UI features with React and Redux, integrating REST APIs from the Java Spring backend team.",
-        "Turned Figma designs into clean, reusable components.",
+        "Built features end-to-end across React frontend and Java Spring backend: RESTful API endpoints, Redux state management, and reusable UI components from Figma specs.",
       ],
     },
   ],
@@ -113,7 +112,7 @@ const lead: Tenant = {
   headline: "I lead frontend teams and build real-time AI interfaces with React and Next.js.",
   contactTitle: "Looking for a frontend lead?",
   summary:
-    "Frontend lead with 8+ years building SaaS products in React and Next.js, including 3+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, CRM dashboards, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
+    "Frontend lead with 8+ years building SaaS products in React and Next.js, including 3+ years leading a frontend team of 12+ engineers. I combine hands-on architecture (real-time AI chat over SSE, CRM dashboards, multi-tenant platforms, embeddable SDKs) with growing engineers, setting standards and turning business goals into delivery plans. Lately I build the operating model for AI-assisted teams using Claude Code and Codex: machine-readable rules, living architecture docs and lint-enforced boundaries, so every engineer's AI agent ships code that follows the same conventions.",
   cv: "/cv/NguyenTuanThanh_FrontendLead.pdf",
   jobs: [
     {
@@ -128,11 +127,11 @@ const lead: Tenant = {
           period: "Since March 2026",
           links: ["app.pillarlab.ai", "RISA AI webchat", "Program Chat SDK"],
           points: [
-            "Started the Pillarlab frontend codebase from scratch and set up the team's AI-assisted development model: a CLAUDE.md / AGENTS.md rule book shared by Claude, Codex and Cursor, plus 16 living architecture docs the agents load on demand.",
+            "Started the Pillarlab frontend codebase from scratch and set up the team's AI-assisted development model: a CLAUDE.md / AGENTS.md rule book shared by Claude Code and Codex, plus 16 living architecture docs the agents load on demand.",
             "Backed the written rules with tooling: Feature-Sliced Design import boundaries in ESLint, a cycle check in lint and 180+ Vitest suites. Teammates update the rules in the same merge request as their feature code.",
-            "Designed and built the AI chat client on AG-UI over SSE: streamed text, tool calls and generative UI cards, with a typewriter buffer that smooths the backend's bursty token stream.",
-            "Built the multi-tenant frontend: one build serves every partner program, with branding, theme and locale resolved per entry at runtime.",
-            "Built the Program Chat SDK iframe embed (about 22 KiB) so partners such as Honda run the assistant on their own websites.",
+            "Designed and developed the AI chat client on AG-UI over SSE: streamed text, tool calls and generative UI cards, with a typewriter buffer that smooths the backend's bursty token stream.",
+            "Implemented the multi-tenant frontend: one build serves every partner program, with branding, theme and locale resolved per entry at runtime.",
+            "Delivered the Program Chat SDK, a lightweight iframe embed that partners such as Honda run on their own websites.",
             "Kept app.pillarlab.ai fast as conversations grow: lazy-loaded routes, a separate embed bundle, scroll-up history pagination and server-state caching in React Query.",
             "Owned frontend security: XSS and data-exfiltration hardening of model output, in-memory tokens, isolated embed storage.",
           ],
@@ -177,7 +176,7 @@ const lead: Tenant = {
   ],
   skills: [
     ["Leadership", "Leading 12+ engineers, mentoring, code-review standards, delivery planning"],
-    ["AI engineering", "Claude Code, Codex, Cursor; CLAUDE.md / AGENTS.md rule books, agent skills, AI code review, lint-enforced conventions"],
+    ["AI engineering", "Claude Code, Codex; CLAUDE.md / AGENTS.md rule books, agent skills, AI code review, lint-enforced conventions"],
     ["Frontend", "React, Next.js, Remix, Vite, React Native, Angular, Chrome extensions"],
     ["State and data", "React Query, Zustand, Redux (Toolkit, Saga), Apollo Client, SSE streaming"],
     ["Architecture", "Feature-Sliced Design, multi-tenant theming, embeddable iframe SDKs, API contract design"],
@@ -197,7 +196,7 @@ const frontend: Tenant = {
   headline: "I build fast, real-time React interfaces, from embeddable SDKs to production AI chat.",
   contactTitle: "Need a senior frontend engineer?",
   summary:
-    "Senior frontend engineer with 8+ years in React and TypeScript, shipping SaaS products end to end, from AI chat platforms and CRM dashboards to embeddable SDKs, plus web and React Native apps for international clients. I specialise in real-time streaming interfaces, rendering performance, bundle size, reliability and frontend architecture. Former frontend team lead, now focused on hands-on engineering.",
+    "Senior frontend engineer with 8+ years in React and TypeScript, shipping SaaS products end to end, from AI chat platforms and CRM dashboards to embeddable SDKs, plus web and React Native apps for international clients. Ships faster with AI-augmented development using Claude Code and Codex. I specialise in real-time streaming interfaces, rendering performance, reliability and frontend architecture. Former frontend team lead, now focused on hands-on engineering.",
   cv: "/cv/NguyenTuanThanh_Frontend.pdf",
   jobs: [
     {
@@ -212,11 +211,12 @@ const frontend: Tenant = {
           period: "Since March 2026",
           links: ["app.pillarlab.ai", "RISA AI webchat", "Program Chat SDK"],
           points: [
-            "Built the AI chat client on AG-UI over SSE: streamed text, tool calls and generative UI cards, with a typewriter buffer that smooths the backend's bursty token stream.",
+            "Developed the AI chat client on AG-UI over SSE: streamed text, tool calls and generative UI cards, with a typewriter buffer that smooths the backend's bursty token stream.",
             "Built the multi-tenant frontend: one build serves every partner program, with branding, theme and locale resolved per entry at runtime.",
             "Kept app.pillarlab.ai fast as conversations grow: lazy-loaded routes, a separate embed bundle, scroll-up history pagination and server-state caching moved to React Query.",
-            "Built the Program Chat SDK iframe embed (about 22 KiB) so partners such as Honda run the assistant on their own websites.",
+            "Delivered the Program Chat SDK, a lightweight iframe embed that partners such as Honda run on their own websites.",
             "Owned frontend security: XSS and data-exfiltration hardening of model output, in-memory tokens, isolated embed storage.",
+            "Established AI-augmented development workflow with Claude Code and Codex across the team: shared repository instructions, automated code review, and lint-enforced conventions.",
           ],
         },
         {
@@ -266,6 +266,7 @@ const frontend: Tenant = {
     ["State and data", "React Query, Zustand, Redux Toolkit, Redux Saga, Apollo Client, SSE streaming"],
     ["Performance", "Code splitting, lazy loading, list virtualization, render optimization, bundle-size budgets, caching"],
     ["UI", "Tailwind CSS, shadcn/ui, MUI, Ant Design, Styled Components"],
+    ["AI workflow", "Claude Code, Codex — AI code review, shared repository instructions, lint-enforced conventions"],
     ["Quality and tooling", "Vitest, Testing Library, Sentry, GTM, Mixpanel, Feature-Sliced Design"],
     ["Backend and cloud", "Node.js, NestJS, GraphQL, PostgreSQL, Redis, SQS, FastAPI, AWS, Serverless"],
     ["Languages", "TypeScript, JavaScript, Python, SQL"],
@@ -280,7 +281,7 @@ const fullstack: Tenant = {
   headline: "I ship web products end to end, from database and API design to the UI people use.",
   contactTitle: "Need someone who ships end to end?",
   summary:
-    "Senior fullstack engineer with 8+ years building SaaS products. At Ringkas I build the Node.js APIs and React applications that borrowers and operations teams use throughout the mortgage process in Indonesia and Saudi Arabia, and the AI chat clients of Pillarlab AI. Before that I led a team of 12+ engineers at HDWEBSOFT.",
+    "Senior fullstack engineer with 8+ years building SaaS products. At Ringkas, I build the Node.js APIs and React applications for the mortgage platform in Indonesia and Saudi Arabia, and the AI chat client for Pillarlab AI. Ships faster with AI-augmented development using Claude Code and Codex. Previously led a team of 12+ engineers at HDWEBSOFT.",
   cv: "/cv/NguyenTuanThanh_Fullstack.pdf",
   jobs: [
     {
@@ -295,7 +296,7 @@ const fullstack: Tenant = {
           links: ["app.ringkas.co.id", "CRM dashboard (internal)"],
           points: [
             "Built GraphQL APIs in Node.js on AWS Lambda for mortgage applications. Implemented access controls and business rules, wrote PostgreSQL migrations, and covered backend changes with unit tests.",
-            "Built React and TypeScript features for the borrower application and the internal CRM dashboard used by mortgage operations teams, including document, KYC and consent flows on AWS S3.",
+            "Developed React and TypeScript features for the borrower application and the internal CRM dashboard used by mortgage operations teams, including document, KYC and consent flows on AWS S3.",
             "Delivered Saudi Arabia features with partners ROSHN and SNB, separating Saudi-specific workflows from code shared with Indonesia so each market releases independently. Defined API contracts with backend engineers.",
           ],
         },
@@ -304,9 +305,10 @@ const fullstack: Tenant = {
           period: "Since March 2026",
           links: ["app.pillarlab.ai", "RISA AI webchat", "Program Chat SDK"],
           points: [
-            "Built the AI chat client for Pillarlab AI SaaS platform and RISA on AG-UI over server-sent events: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program.",
-            "Built the Program Chat SDK, an iframe embed of about 22 KB that partners such as Honda run on their own websites.",
-            "Owned frontend performance (lazy routes, history pagination, React Query) and XSS hardening of model output.",
+            "Developed the AI chat client for Pillarlab AI SaaS platform and RISA on AG-UI over server-sent events: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program.",
+            "Delivered the Program Chat SDK, a lightweight iframe embed that partners such as Honda run on their own websites.",
+            "Owned client-side performance (lazy routes, history pagination, React Query) and XSS hardening of model output.",
+            "Established AI-augmented development workflow with Claude Code and Codex across the team: shared repository instructions, automated code review, and lint-enforced conventions.",
           ],
         },
       ],
@@ -315,17 +317,18 @@ const fullstack: Tenant = {
     },
     {
       ...hdwebsoftBase,
+      role: "Software Engineer, then Technical Lead",
       groups: [
         {
           points: [
-            "Led architecture and code reviews for a team of 12+ engineers. Worked with business analysts and backend leads to define API contracts and estimate delivery.",
+            "Delivered 10+ client projects across React, Node.js and Python stacks for a team of 12+ engineers. Defined API contracts, reviewed pull requests, and drove technical decisions end-to-end.",
           ],
         },
-        projects.homemeta,
-        projects.crowdclip,
-        projects.serif,
-        projects.toku,
-        projects.responsum,
+        { ...projects.homemeta, points: ["Technical Lead for a US real estate SaaS platform. Turned requirements into technical specs, assigned tasks across property analysis, mapping and campaign modules. Built features with React, TypeScript and Zustand; designed REST API contracts and integrated backend services."] },
+        { ...projects.crowdclip, points: ["Led development for a SaaS video editing platform. Built the editing UI with React, Redux and Konva.js; built Node.js services for video processing and upload workflows."] },
+        { ...projects.serif, points: ["Implemented real-time features end-to-end: Socket.IO server for chat and matching, Agora SDK for live streaming and video calls."] },
+        { ...projects.toku, points: ["Developed a SaaS platform with CRM dashboards for the oil and gas industry using React and Angular; integrated REST APIs."] },
+        { ...projects.responsum, points: ["Shipped React Native apps (iOS / Android) with REST API integration for clinic workflows."] },
       ],
     },
     earlyJob,
@@ -339,8 +342,8 @@ const fullstack: Tenant = {
     ["Data", "PostgreSQL, Redis"],
     ["Cloud and DevOps", "AWS (Lambda, S3, SQS, EC2, CloudFront, RDS), Docker, Git, GitLab"],
     ["AI tooling", "Claude Code, Codex: AI code review, shared repository instructions, lint-enforced conventions"],
-    ["Quality and security", "Jest, Vitest, Testing Library, Sentry, authentication and RBAC, XSS hardening"],
-    ["Also used", "NestJS, Python (FastAPI, LangGraph), Sequelize, Remix, MongoDB"],
+    ["Quality and security", "Jest, Vitest, Testing Library, Sentry, XSS hardening"],
+    ["Also used", "NestJS, Python (FastAPI, LangGraph), Remix, MongoDB"],
   ],
 };
 

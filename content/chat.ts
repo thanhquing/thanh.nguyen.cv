@@ -26,7 +26,7 @@ const pillarlabProjects: UiCard = {
     },
     {
       title: "Program Chat SDK",
-      body: "An iframe embed of about 22 KiB, so partners such as Honda run the assistant on their own sites.",
+      body: "A lightweight iframe embed that partners such as Honda run on their own sites.",
       tags: ["Embed", "iframe", "Security"],
     },
     {
@@ -37,7 +37,7 @@ const pillarlabProjects: UiCard = {
     {
       title: "AI-assisted team model",
       body: "A CLAUDE.md / AGENTS.md rule book, 16 living architecture docs and lint-enforced boundaries.",
-      tags: ["Claude Code", "Codex", "Cursor"],
+      tags: ["Claude Code", "Codex"],
     },
   ],
 };
@@ -176,7 +176,7 @@ export const prompts: Record<TenantId, Prompt[]> = {
           card: {
             kind: "metrics",
             items: [
-              { value: "~22 KiB", label: "chat SDK embed" },
+              { value: "lightweight", label: "chat SDK embed" },
               { value: "8+", label: "years with React and TypeScript" },
               { value: "2", label: "markets shipping independently" },
               { value: "iOS + Android", label: "React Native apps for clients" },
@@ -195,7 +195,7 @@ export const prompts: Record<TenantId, Prompt[]> = {
       answer: [
         {
           type: "text",
-          text: "The AI chat client for Pillarlab AI and RISA, on AG-UI over SSE: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program, and the Program Chat SDK, an iframe embed of about 22 KB, runs on partner sites such as Honda.",
+          text: "The AI chat client for Pillarlab AI and RISA, on AG-UI over SSE: streamed text, tool calls and generative UI cards. One multi-tenant build serves every partner program, and the Program Chat SDK, a lightweight iframe embed that runs on partner sites such as Honda.",
         },
         { type: "tool", name: "show_projects", card: pillarlabProjects },
       ],

@@ -25,7 +25,7 @@ export default function Home({ tenant: initial }: { tenant: TenantId }) {
   const switchRole = (next: TenantId) => {
     setId(next);
     window.history.replaceState(null, "", tenants[next].path);
-    document.title = `${person.latinName}, ${tenants[next].title}`;
+    document.title = `${person.name}, ${tenants[next].title}`;
   };
 
   return (
@@ -70,14 +70,13 @@ function Hero({ id }: { id: TenantId }) {
 
         <motion.h1
           className={h.name}
-          lang="vi"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.05 }}
         >
-          Nguyễn
+          <span className={h.nameAccent}>Thanh</span>
           <br />
-          Tuấn <span className={h.nameAccent}>Thanh</span>
+          Nguyen
         </motion.h1>
 
         <AnimatePresence mode="wait">

@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: PageProps<"/apps/[slug]">): P
   const app = appBySlug((await params).slug);
   if (!app) return {};
   return {
-    title: `${app.name} for Mac, by Nguyen Tuan Thanh`,
+    title: `${app.name} for Mac, by Thanh Nguyen`,
     description: `${app.subtitle}. ${app.description[0]}`,
     alternates: { canonical: `/apps/${app.slug}` },
     openGraph: { images: [app.icon] },
